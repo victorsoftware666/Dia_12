@@ -2,6 +2,8 @@ package com.projetojpa.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-public interface Repository  extends JpaRepository<Cliente><id>{
+import com.projetojpa.entity.Cliente;
+
+public interface ClienteRepository extends JpaRepository<Cliente, Long> {
 
 }

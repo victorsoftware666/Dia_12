@@ -1,22 +1,25 @@
 package com.projetojpa.entity;
 
 import jakarta.persistence.Column;
-
-import:jakarta.persistence:GenerateValue;
-import:jakarta.persistence:GenerationType;
-import:jakarta.persistence:Entity;
-import:jakarta.persistence:id;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
 
 @Entity
 
-
-public class Entity {
+public class Cliente {
 	
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	private long id;
 	
 	@Column(name = "nome")
-	private String none;
+	private String nome;
 	
+	@Column(name = "fone")
+	private double fone;
+
 	public long getId() {
 		return id;
 	}
@@ -25,24 +28,22 @@ public class Entity {
 		this.id = id;
 	}
 
-	public String getNone() {
-		return none;
+	public String getNome() {
+		return nome;
 	}
 
-	public void setNone(String none) {
-		this.none = none;
+	public void setNome(String nome) {
+		this.nome = nome;
 	}
 
-	public double getPreco() {
-		return preco;
+	public double getFone() {
+		return fone;
 	}
 
-	public void setPreco(double preco) {
-		this.preco = preco;
+	public void setFone(double fone) {
+		this.fone = fone;
 	}
-
-	@Column(name = "preco")
-	private double preco;
 	
-
+	
+	
 }
